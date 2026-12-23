@@ -1,0 +1,15 @@
+
+services:
+  fullstack:
+    build: .
+    container_name: llamaindex-fullstack
+    ports:
+      - "5601:5601"
+      - "3000:3000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./saved_index:/app/saved_index
+      - ./documents:/app/documents
+      - ./stored_documents.pkl:/app/stored_documents.pkl
+    restart: unless-stopped

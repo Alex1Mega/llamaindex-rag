@@ -1,0 +1,11 @@
+**/build
+**/node_modules
+**/postman_examples
+**/index.json
+**/stored_documents.pkl
+.venv
+**/.venv
+**/node_modules
+.git
+__pycache__
+*.pyc
