@@ -1,5 +1,5 @@
 import asyncio
-from task_3.rag_app import main as rag_main
+from task_3.sec_chatbot import main as rag_main
 from task_4.function_agent import main as agent_main
 
 def main():
@@ -13,7 +13,7 @@ def main():
 
         if choice == "1":
             print("This is task 3")
-            rag_main()
+            asyncio.run(rag_main())
 
         elif choice == "2":
             print("This is task 4")
